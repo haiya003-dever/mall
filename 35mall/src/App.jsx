@@ -5,7 +5,9 @@ import { Routes, Route, Link } from "react-router-dom";
 import All from "./com/All";
 import Top from "./com/Top";
 import Bottom from "./com/Bottom";
-import Best from "./com/Best";
+import Button from "react-bootstrap/Button";
+import Board from "./com/Board";
+import List from "./com/List";
 import "./App.css";
 import Detail from "./com/Detail";
 import data from "./data";
@@ -35,6 +37,11 @@ function App() {
             <Nav.Link as={Link} to="/bottom">
               BOTTOM
             </Nav.Link>
+            <Nav.Link as={Link} to="/board">
+              <div className="NavBtn">
+                <Button variant="primary">게시판</Button>
+              </div>
+            </Nav.Link>
           </Nav>
         </Container>
       </Navbar>
@@ -54,8 +61,21 @@ function App() {
           <Route path="/top" element={<Top />}></Route>
           <Route path="/bottom" element={<Bottom />}></Route>
           <Route path="/detail/:id" element={<Detail />}></Route>
+          <Route path="/board" element={<Board />} />
         </Routes>
       </div>
+      {/* <Routes>
+        <Route
+          path="/"
+          element={
+            <>
+              <h1>게시판 만들기</h1>
+              <Link to="/board"></Link>
+            </>
+          }
+        ></Route>
+        <Route path="/board" element={<Board />}></Route>
+      </Routes> */}
       <footer>
         <ul className="link">
           <li>
