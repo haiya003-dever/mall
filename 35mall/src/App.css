@@ -7,6 +7,7 @@
 }
 ul {
   list-style: none;
+  padding-left: 0px;
 }
 a {
   color: inherit;
@@ -312,7 +313,7 @@ body {
     border: none;
   }
   button.buy:hover {
-    background-color: #555;
+    background-color: #aaa;
   }
   /*결제*/
   .wrap2 {
@@ -391,7 +392,7 @@ body {
     border: none;
   }
   button.buy:hover {
-    background-color: #555;
+    background-color: #aaa;
   }
   /*footer*/
   footer {
@@ -474,11 +475,11 @@ body {
   }
   .boardBtn {
     background-color: #c3b7a0;
-    width: 80px;
+    width: 60px;
   }
 
   .boardBtn:hover {
-    background-color: #555;
+    background-color: #aaa;
   }
   .wrapBtn {
     display: flex;
@@ -491,46 +492,179 @@ body {
     position: relative;
   }
   .NavBtn Button {
-    width: 70px;
+    width: 55px;
     text-align: center;
     position: absolute;
-    right: 50px;
+    padding: none;
+    right: 20px;
     top: 12px;
+    font-size: 11px;
     background-color: #c3b7a0;
+    --bs-btn-font-family: "Noto Sans KR", sans-serif;
+    --bs-btn-active-border-color: #aaa;
+    --bs-btn-active-bg-color: #aaa;
   }
   .NavBtn Button:hover {
-    background-color: #555;
+    background-color: #aaa;
   }
   /*List*/
+
   .Lists {
     font-size: 17px;
   }
   .list {
-    display: flex;
-    width: 75%;
+    width: 100%;
+    text-align: center;
     margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
   }
   .list h4:nth-of-type(1) {
-    width: 80%;
-    font-size: 17px;
+    width: 100%;
+    font-size: 13px;
   }
   .list h4:nth-of-type(2) {
     font-size: 15px;
-    width: 60%;
+    width: 50%;
     display: none;
   }
+  .list p {
+    font-size: 12px;
+    width: 100%;
+    text-align: center;
+  }
   .listBtn {
-    width: 20%;
+    width: 10%;
     display: flex;
-    justify-content: flex-end;
+    align-items: center;
+    justify-content: center;
   }
   .listBtn button {
     border: none;
-    width: 70px;
+    width: 50px;
+    height: 30px;
     background-color: #c3b7a0;
   }
   .listBtn button:hover {
-    background-color: #555;
+    background-color: #aaa;
+  }
+  .popup {
+    position: fixed;
+    bottom: 100px;
+    right: 10%;
+    width: 250px;
+    font-size: 13px;
+    z-index: 20;
+  }
+  .popupTxt {
+    background-color: #702b3d;
+    color: white;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+  }
+
+  .popupTxt p:nth-of-type(1) {
+    font-size: 25px;
+    margin-bottom: 10px;
+    font-family: "Bodoni Moda", serif;
+  }
+  .popupTxt p:nth-of-type(2) {
+    font-size: 12px;
+    margin: 0px auto;
+  }
+  .popup input {
+    height: 50px;
+    text-align: left;
+    border: none;
+    padding-left: 5px;
+  }
+  .popup input:focus {
+    outline: none;
+  }
+  .qna {
+    border: 1px solid #ccc;
+    position: relative;
+    background-color: #fff;
+  }
+  .qna button {
+    border: none;
+    width: 50px;
+    height: 30px;
+    position: Absolute;
+    bottom: 5px;
+    right: 5px;
+    color: white;
+    border-radius: 5px;
+    background-color: #702b3d;
+  }
+  .qna button:hover {
+    background-color: rgb(30, 30, 128);
+    color: #fff;
+  }
+  .chat_btn {
+    width: 70px;
+    height: 30px;
+    border-radius: 20px;
+    color: #fff;
+    border: none;
+    position: fixed;
+    bottom: 50px;
+    right: 20px;
+    font-size: 12px;
+    background-color: #702b3d;
+  }
+  .chat_btn:hover {
+    background-color: rgb(30, 30, 128);
+  }
+  .chat-box {
+    width: 250px;
+    height: 300px;
+
+    padding: 20px;
+    background-color: #f5f6f8;
+    /* border-radius: 10px; */
+    border: 1px solid #ccc;
+    border-bottom: none;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    z-index: 20;
+  }
+
+  /* 챗봇 답변 */
+  .bot-msg {
+    align-self: flex-start;
+    max-width: 80%;
+    font-size: 12px;
+    padding: 12px 15px;
+    background-color: #fff;
+    color: #333;
+    border-radius: 15px 15px 15px 0;
+
+    line-height: 1.6;
+    word-break: keep-all;
+  }
+
+  /* 사용자 질문 */
+  .user-msg {
+    align-self: flex-end;
+    max-width: 80%;
+    padding: 12px 15px;
+    font-size: 12px;
+    background-color: #702b3d;
+    color: #fff;
+    border-radius: 15px 15px 0 15px;
+    line-height: 1.6;
+    word-break: keep-all;
   }
 }
 @media (min-width: 768px) and (max-width: 1200px) {
@@ -829,7 +963,7 @@ body {
     border: none;
   }
   button.buy:hover {
-    background-color: #555;
+    background-color: #aaa;
   }
   /*footer*/
   .link {
@@ -908,7 +1042,7 @@ body {
   }
 
   .boardBtn:hover {
-    background-color: #555;
+    background-color: #aaa;
   }
   .wrapBtn {
     display: flex;
@@ -927,9 +1061,12 @@ body {
     right: 50px;
     top: 12px;
     background-color: #c3b7a0;
+    --bs-btn-font-family: "Noto Sans KR", sans-serif;
+    --bs-btn-active-border-color: #aaa;
+    --bs-btn-active-bg-color: #aaa;
   }
   .NavBtn Button:hover {
-    background-color: #555;
+    background-color: #aaa;
   }
   /*List*/
   .Lists {
@@ -938,7 +1075,7 @@ body {
   .list {
     display: flex;
     width: 70%;
-    margin: 30px auto;
+    margin: 0px auto;
   }
   .list h4:nth-of-type(1) {
     width: 20%;
@@ -948,18 +1085,136 @@ body {
     font-size: 13px;
     width: 60%;
   }
+  .list p {
+    font-size: 12px;
+    width: 15%;
+    text-align: center;
+  }
   .listBtn {
-    width: 20%;
+    width: 10%;
     display: flex;
     justify-content: flex-end;
   }
   .listBtn button {
     border: none;
-    width: 70px;
+    height: 30px;
+    width: 50px;
     background-color: #c3b7a0;
   }
   .listBtn button:hover {
-    background-color: #555;
+    background-color: #aaa;
+  }
+  .popup {
+    position: fixed;
+    bottom: 100px;
+    right: 10%;
+    z-index: 20;
+  }
+  .popupTxt {
+    background-color: #702b3d;
+    color: white;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+  }
+
+  .popupTxt p:nth-of-type(1) {
+    font-size: 25px;
+    margin-bottom: 10px;
+    font-family: "Bodoni Moda", serif;
+  }
+  .popupTxt p:nth-of-type(2) {
+    font-size: 12px;
+    margin: 0px auto;
+  }
+  .popup input {
+    height: 50px;
+    text-align: left;
+    border: none;
+    padding-left: 5px;
+  }
+  .popup input:focus {
+    outline: none;
+  }
+  .qna {
+    border: 1px solid #ccc;
+    position: relative;
+    background-color: #fff;
+  }
+  .qna button {
+    border: none;
+    width: 50px;
+    height: 30px;
+    position: Absolute;
+    bottom: 5px;
+    right: 5px;
+    color: white;
+    border-radius: 5px;
+    background-color: #702b3d;
+  }
+  .qna button:hover {
+    background-color: rgb(30, 30, 128);
+    color: #fff;
+  }
+  .chat_btn {
+    width: 70px;
+    height: 30px;
+    border-radius: 20px;
+    color: #fff;
+    border: none;
+    position: fixed;
+    bottom: 50px;
+    right: 20px;
+    font-size: 12px;
+    background-color: #702b3d;
+  }
+  .chat_btn:hover {
+    background-color: rgb(30, 30, 128);
+  }
+  .chat-box {
+    width: 350px;
+    height: 400px;
+    padding: 20px;
+    background-color: #f5f6f8;
+    /* border-radius: 10px; */
+    border: 1px solid #ccc;
+    border-bottom: none;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    z-index: 20;
+  }
+
+  /* 챗봇 답변 */
+  .bot-msg {
+    align-self: flex-start;
+    max-width: 80%;
+    padding: 12px 15px;
+    background-color: #fff;
+    color: #333;
+    border-radius: 15px 15px 15px 0;
+    font-size: 14px;
+    line-height: 1.6;
+    word-break: keep-all;
+  }
+
+  /* 사용자 질문 */
+  .user-msg {
+    align-self: flex-end;
+    max-width: 80%;
+    padding: 12px 15px;
+    background-color: #702b3d;
+    color: #fff;
+    border-radius: 15px 15px 0 15px;
+    font-size: 14px;
+    line-height: 1.6;
+    word-break: keep-all;
   }
 }
 @media (min-width: 1200px) {
@@ -975,7 +1230,6 @@ body {
     text-align: center;
     font-size: 18px;
     background: #444;
-
     /* Center slide text vertically */
     display: flex;
     justify-content: center;
@@ -1263,11 +1517,10 @@ body {
     margin-top: 20px;
     background-color: #702b3d;
     color: white;
+    --bs-btn-hover-bg: rgb(30, 30, 128);
     border: none;
   }
-  button.buy:hover {
-    background-color: #555;
-  }
+
   /*footer*/
   .link {
     display: flex;
@@ -1345,8 +1598,9 @@ body {
   }
 
   .boardBtn:hover {
-    background-color: #555;
+    background-color: #aaa;
   }
+
   .wrapBtn {
     display: flex;
     width: 100%;
@@ -1364,10 +1618,14 @@ body {
     right: 50px;
     top: 12px;
     background-color: #c3b7a0;
+    --bs-btn-font-family: "Noto Sans KR", sans-serif;
+    --bs-btn-active-border-color: #aaa;
+    --bs-btn-active-bg-color: #aaa;
   }
   .NavBtn Button:hover {
-    background-color: #555;
+    background-color: #aaa;
   }
+
   /*List*/
   .Lists {
     font-size: 17px;
@@ -1379,23 +1637,139 @@ body {
   }
   .list h4:nth-of-type(1) {
     width: 20%;
-    font-size: 17px;
+    font-size: 15px;
   }
   .list h4:nth-of-type(2) {
     font-size: 15px;
     width: 60%;
   }
+  .list p {
+    width: 12%;
+  }
   .listBtn {
-    width: 20%;
+    width: 8%;
     display: flex;
     justify-content: flex-end;
   }
   .listBtn button {
     border: none;
-    width: 70px;
+    width: 50px;
+    height: 30px;
     background-color: #c3b7a0;
   }
   .listBtn button:hover {
-    background-color: #555;
+    background-color: #aaa;
+  }
+  .popup {
+    position: fixed;
+    bottom: 120px;
+    right: 6%;
+    z-index: 20;
+  }
+  .popupTxt {
+    background-color: #702b3d;
+    color: white;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+  }
+
+  .popupTxt p:nth-of-type(1) {
+    font-size: 25px;
+    margin-bottom: 10px;
+    font-family: "Bodoni Moda", serif;
+  }
+  .popupTxt p:nth-of-type(2) {
+    font-size: 12px;
+    margin: 0px auto;
+  }
+  .popup input {
+    height: 50px;
+    text-align: left;
+    border: none;
+    padding-left: 5px;
+  }
+  .popup input:focus {
+    outline: none;
+  }
+  .qna {
+    border: 1px solid #ccc;
+    position: relative;
+    background-color: #fff;
+  }
+  .qna button {
+    border: none;
+    width: 50px;
+    height: 30px;
+    position: Absolute;
+    bottom: 5px;
+    right: 5px;
+    color: white;
+    border-radius: 5px;
+    background-color: #702b3d;
+  }
+  .qna button:hover {
+    background-color: rgb(30, 30, 128);
+    color: #fff;
+  }
+  .chat_btn {
+    width: 70px;
+    height: 30px;
+    border-radius: 10px;
+    color: #fff;
+    border: none;
+    position: fixed;
+    bottom: 50px;
+    right: 20px;
+    font-size: 12px;
+    background-color: #702b3d;
+  }
+  .chat_btn:hover {
+    background-color: rgb(30, 30, 128);
+  }
+  .chat-box {
+    width: 350px;
+    height: 400px;
+    padding: 20px;
+    background-color: #f5f6f8;
+    /* border-radius: 10px; */
+    border: 1px solid #ccc;
+    border-bottom: none;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    z-index: 20;
+  }
+
+  /* 챗봇 답변 */
+  .bot-msg {
+    align-self: flex-start;
+    max-width: 80%;
+    padding: 12px 15px;
+    background-color: #fff;
+    color: #333;
+    border-radius: 15px 15px 15px 0;
+    font-size: 14px;
+    line-height: 1.6;
+    word-break: keep-all;
+  }
+
+  /* 사용자 질문 */
+  .user-msg {
+    align-self: flex-end;
+    max-width: 80%;
+    padding: 12px 15px;
+    background-color: #702b3d;
+    color: #fff;
+    border-radius: 15px 15px 0 15px;
+    font-size: 14px;
+    line-height: 1.6;
+    word-break: keep-all;
   }
 }

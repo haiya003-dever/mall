@@ -11,9 +11,10 @@ import List from "./com/List";
 import "./App.css";
 import Detail from "./com/Detail";
 import data from "./data";
+import Chatbot from "./com/Chatbot";
 
 function App() {
-  const [search, setSearch] = useState("");
+  const [visible, setVisible] = useState(false);
 
   // const result = data.filter((item) => {
   //   return (
@@ -76,6 +77,15 @@ function App() {
         ></Route>
         <Route path="/board" element={<Board />}></Route>
       </Routes> */}
+      <button
+        onClick={() => {
+          setVisible(!visible);
+        }}
+        className="chat_btn"
+      >
+        채팅문의
+      </button>
+      {visible == true ? <Chatbot /> : null}
       <footer>
         <ul className="link">
           <li>

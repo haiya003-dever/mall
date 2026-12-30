@@ -181,7 +181,7 @@ function Detail() {
               </button>
               <div className="buy">
                 <Button
-                  variant="outline-success"
+                  // variant="outline-success"
                   className="buy_btn"
                   onClick={() => {
                     alert("로그인이 필요한 서비스입니다");
